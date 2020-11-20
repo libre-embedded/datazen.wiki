@@ -9,3 +9,5 @@ An individual storage entity should serve network clients and have an HTTP UI + 
 Load file system assets by URI?
 
 Runtime state should be serializable
+
+It should maybe also be an FTP server?
