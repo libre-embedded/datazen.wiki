@@ -1,3 +1,7 @@
+New stuff:
+* we should manage the version numbers as major/minor/etc variables
+* we should produce a dependency graph (and populate with the info about what got loaded, use this as a better "describe")
+
 For parallelizing jobs in a dependency tree (or graph), you basically can work your way to all leaf nodes by using recursion + a stack in the handler itself.
 
 When you're finally a leaf, you should enque your work into some work dispatching engine which should block until complete
