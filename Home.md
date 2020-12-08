@@ -1,3 +1,15 @@
+# Vision
+
+A config-gen tool seriously benefits from some sort of dynamic user interface where you can view artifacts (type-specific views i.e. HTML, SVG, markdown, etc.), generate with an embedded CLI or UI buttons.
+
+It does not need to provide text editing.
+
+It should poll the underlying source for changes.
+
+It should have tabs or some way of organizing the view of the source information (manual refresh capability in addition to automated). Maybe we can tie to the write events on files somehow?
+
+It should also visually display the dependency relationship between tasks.
+
 # Tasks
 
 * datazen should have a "dry-run" mode where you just see if you can generate stuff but you don't actually
