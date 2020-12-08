@@ -1,6 +1,7 @@
 # Tasks
 
 * datazen should have a "dry-run" mode where you just see if you can generate stuff but you don't actually
+  * have this functionally mean that all output paths are overridden to temp ones
 
 * rendered output should be more customize-able and possibly use some kind of "attributes" or "categories" for what kinds of things should be included or excluded
   * arbitrary user data should be embed-able (maybe from a config dependency?)
