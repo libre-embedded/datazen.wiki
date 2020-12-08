@@ -1,8 +1,8 @@
 New stuff:
-* we should produce a dependency graph (and populate with the info about what got loaded, use this as a better "describe")
 * allow "comments" to be added to rendered files, this could allow auditing if render outputs were modified (if we added a command) and it could let us leave manual mods alone
   * it should use the datazen version as well
 * more generally the comments let us provide a better UX with generated files
+* we should produce a dependency graph (and populate with the info about what got loaded, use this as a better "describe")
 
 For parallelizing jobs in a dependency tree (or graph), you basically can work your way to all leaf nodes by using recursion + a stack in the handler itself.
 
