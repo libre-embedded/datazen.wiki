@@ -10,6 +10,8 @@ It should have tabs or some way of organizing the view of the source information
 
 It should also visually display the dependency relationship between tasks.
 
+The plan to get here should be to use datazen in an incrementally more mature state until it's capable of producing sophisticated web development content.
+
 # Tasks
 
 * datazen should have a "dry-run" mode where you just see if you can generate stuff but you don't actually
