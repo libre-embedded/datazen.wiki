@@ -29,6 +29,8 @@ The plan to get here should be to use datazen in an incrementally more mature st
 
 * We'll have to figure out some strategy to document the project. Maybe partially generated partially gleaned from source?
 
+* outline requirements in case we ever want to significantly refactor, re-design or re-implement (i.e. schemas, implicit design decisions and features)
+
 * we should produce a dependency graph (and populate with the info about what got loaded, use this as a better "describe")
 
 For parallelizing jobs in a dependency tree (or graph), you basically can work your way to all leaf nodes by using recursion + a stack in the handler itself.
