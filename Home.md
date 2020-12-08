@@ -1,5 +1,7 @@
 # Tasks
 
+* datazen should have a "dry-run" mode where you just see if you can generate stuff but you don't actually
+
 * rendered output should be more customize-able and possibly use some kind of "attributes" or "categories" for what kinds of things should be included or excluded
   * arbitrary user data should be embed-able (maybe from a config dependency?)
 
@@ -8,8 +10,6 @@
   * maybe we should limit choices to "is source" and "is artifact" where for sources we care about "generator", "hash" (possible extension of other sources). "artifact" gets those, but more (i.e. timestamp)
 
 # Backlog
-
-* datazen should have a "dry-run" mode where you just see if you can generate stuff but you don't actually
 
 * we should produce a dependency graph (and populate with the info about what got loaded, use this as a better "describe")
 
