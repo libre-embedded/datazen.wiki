@@ -30,6 +30,14 @@ The plan to get here should be to use datazen in an incrementally more mature st
 * We'll have to figure out some strategy to document the project. Maybe partially generated partially gleaned from source?
 
 * outline requirements in case we ever want to significantly refactor, re-design or re-implement (i.e. schemas, implicit design decisions and features)
+  * "the following types must be load-able"
+  * individual type definitions
+  * types of valid serializion formats
+  * global vs. partitioned loading
+  * dependency declarations
+  * types of targets/recipes
+  * requirements for each type of target
+  * requirements of the CLI w.r.t the manifest schema and desired features
 
 * we should produce a dependency graph (and populate with the info about what got loaded, use this as a better "describe")
 
