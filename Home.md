@@ -16,6 +16,10 @@ The plan to get here should be to use datazen in an incrementally more mature st
 
 * datazen should have a "dry-run" mode where you just see if you can generate stuff but you don't actually
   * have this functionally mean that all output paths are overridden to temp ones
+  * use this to measure performance, execution time of basically everything...
+    * this should either get written to the output directory or the cache (probably the cache), or maybe even somewhere else
+
+* we should start building a dependency graph for debugging and visualization, i.e. instead of an "audit" operation it'd be nice to just get a view of what's up with the manifest and the state of the targets (plus dependency relationships, which files have been loaded into what buckets, what has changed, etc.)
 
 * add support for a `capture` top-level key, this runs a specified command-line command and exposes the output in its dependency dict as `"stdout"` and `"stderr"` (plus whatever else, maybe `exitcode` and `cmd` or something)
   * this would allow you to plumb certain things in like your help message output into a README, etc. (obviously it lets you run commands, too)
