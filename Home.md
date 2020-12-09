@@ -14,6 +14,8 @@ The plan to get here should be to use datazen in an incrementally more mature st
 
 # Tasks
 
+* figure out schema types and refactor the manifest schema with it, make them load-able
+
 * datazen should have a "dry-run" mode where you just see if you can generate stuff but you don't actually
   * have this functionally mean that all output paths are overridden to temp ones
   * use this to measure performance, execution time of basically everything...
