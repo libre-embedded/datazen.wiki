@@ -18,6 +18,8 @@ The plan to get here should be to use datazen in an incrementally more mature st
 
 # Tasks
 
+* should allow "variant" (`list` of `str`) for templates, not sure how to do it though... (i.e. how to encode it into the manifest)
+
 * figure out schema types and refactor the manifest schema with it, make them load-able
 
 * datazen should have a "dry-run" mode where you just see if you can generate stuff but you don't actually
