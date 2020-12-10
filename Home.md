@@ -12,6 +12,10 @@ It should also visually display the dependency relationship between tasks.
 
 The plan to get here should be to use datazen in an incrementally more mature state until it's capable of producing sophisticated web development content.
 
+# Bugs
+
+* if a depending target doesn't exist, the failure mode is silent
+
 # Tasks
 
 * figure out schema types and refactor the manifest schema with it, make them load-able
